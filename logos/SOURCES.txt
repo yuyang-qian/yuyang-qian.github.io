@@ -1,0 +1,31 @@
+Logo sources (retrieved 2026-11-14)
+==================================
+
+PD Survey
+  User-provided artwork: pd_survey_logo.png (1938 x 530 pixels, 144 dpi).
+  Original PNG remains unchanged. LaTeX trims only the surrounding whitespace
+  when displaying this mark in the upper-left corner of the first page.
+
+Nanjing University
+  User-provided replacement: nju.png (360 x 360 pixels, RGBA).
+  Displayed directly without trimming or modifying the supplied artwork.
+
+UC San Diego circular seal
+  Official seal page and usage guidance:
+  https://brand.ucsd.edu/logos/uc-san-diego-seal/index.html
+  Original vector artwork, saved unchanged as ucsd-seal.svg:
+  https://brand.ucsd.edu/_images/logos-and-brand-elements/additional-campus-logos/ucsd-seal.svg
+  ucsd-seal.pdf is a vector conversion with the original navy and gold colors.
+  SVG CSS fill rules were inlined during conversion for correct color rendering.
+  Only the surrounding empty canvas was cropped; the seal was not redrawn.
+
+StepFun
+  Official website:
+  https://www.stepfun.com/
+  Original vector wordmark, saved unchanged as stepfun.svg:
+  https://static.stepfun.com/static/step-website/assets/logo-B0FsyLQP.svg
+  stepfun.pdf is a vector conversion of the official SVG.
+
+PDFs are included so ordinary pdfLaTeX can compile without SVG tooling.
+All marks retain their original colors, aspect ratios and artwork.
+Institutional names and marks remain the property of their respective owners.
