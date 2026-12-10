@@ -98,6 +98,18 @@
             "src": "../logos/Parallel Decoding Survey Logo Short LQ.jpg",
             "canvas": [88, 24]
           }
+        },
+        {
+          "id": "specrua",
+          "paper_anchor": "paper-specrua",
+          "name": "SpecRUA",
+          "url": "https://github.com/LAMDA-effML/SpecRUA",
+          "description": "Speculative robot-use agents.",
+          "logo": {
+            "src": "../logos/SpecRUA_LQ.png",
+            "remove_white": true,
+            "canvas": [68, 24]
+          }
         }
       ]
     },
