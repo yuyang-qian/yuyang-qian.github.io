@@ -98,6 +98,10 @@
             50% { background-color: #d4e0f0; }
         }
 
+        .zebra-list b u {
+            white-space: nowrap;
+        }
+
         /* ===== Paper Logo Badge ===== */
         .paper-logo-wrapper {
             display: flex;
@@ -444,6 +448,30 @@
 
         <h2>Preprints</h2>
         <ul class="zebra-list">
+
+            <li class="paper-with-logo" id="paper-ora" tabindex="-1">
+                <div class="paper-logo-wrapper">
+                <a class="paper-logo-badge" href="https://github.com/fast-rua/ORA" target="_blank">
+                    <img src="logos/ORA_Logo_LQ.png" alt="ORA Logo">
+                </a>
+                <div class="paper-content">
+                <p>
+                    ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents.
+                    <a href="https://arxiv.org/abs/2612.45193" target="_blank">[arXiv]</a>
+                    <a href="https://fastrua.ai/ora/" target="_blank">[blog]</a>
+                    <a href="https://github.com/fast-rua/ORA" target="_blank">[code]</a>
+                </p>
+                <p>
+                    Yuanbo Yang, Yulun Wu, Shaoxiong Duan, Quanquan Peng, Junda Chen, Yi Sun, Siyi Chen, Zhaoning Wang, <b><u>Yu-Yang Qian</u></b>, Jun Gao, and Hao Zhang.
+                </p>
+                <p>
+                    <i>ArXiv preprint: arXiv:2612.45193</i>, 2026.
+                </p>
+                </div>
+                </div>
+            </li>
+
+            <br>
 
             <li class="paper-with-logo" id="paper-specrua" tabindex="-1">
                 <div class="paper-logo-wrapper">
@@ -1153,7 +1181,7 @@
         <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 0.4em; margin-top: 0.5em;">
             <div id="footer" style="border-top: none;">
                 <div id="footer-text">
-                    Last Modified: 2026.12.17
+                    Last Modified: 2026.12.29
                 </div>
             </div>
             <div class="visitor-map-wrapper" id="visitor-map-container"></div>
