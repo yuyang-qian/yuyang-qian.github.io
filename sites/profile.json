@@ -110,6 +110,14 @@
             "remove_white": true,
             "canvas": [68, 24]
           }
+        },
+        {
+          "id": "dleap",
+          "paper_anchor": "paper-dleap",
+          "name": "DLeap",
+          "url": "https://github.com/LAMDA-effML/DLeap",
+          "description": "Scaling parallel speculative decoding via conditional context retrieval.",
+          "logo": null
         }
       ]
     },
